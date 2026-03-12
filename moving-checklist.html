@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Checklist | Janet Brailsford - Keller Williams Atlanta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: #f0d5d8; background: #0f0507; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+        .hero { padding: 120px 40px; background: linear-gradient(135deg, #1a0208 0%, #2d0a12 50%, #0f0507 100%); position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -10%; width: 600px; height: 600px; background: #c8102e; border-radius: 50%; opacity: 0.15; z-index: 0; }
+        .hero-content { max-width: 1000px; margin: 0 auto; position: relative; z-index: 1; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 68px; font-weight: 700; line-height: 1.1; color: #fff; margin-bottom: 24px; }
+        .hero-subtitle { font-size: 24px; color: #c8102e; font-weight: 500; margin-bottom: 32px; letter-spacing: 2px; text-transform: uppercase; }
+        .hero-description { font-size: 18px; color: #d4a5ab; max-width: 700px; margin-bottom: 48px; line-height: 1.8; }
+        .hero-cta { display: inline-block; padding: 16px 36px; background: #c8102e; color: white; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; cursor: pointer; }
+        .hero-cta:hover { background: #a00824; transform: translateY(-2px); box-shadow: 0 12px 32px rgba(200, 16, 46, 0.25); }
+        .section { padding: 80px 40px; background: #1a0a0e; margin: 40px 0; border-radius: 8px; }
+        .section-header { margin-bottom: 60px; max-width: 800px; }
+        .section-label { font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #c8102e; font-weight: 600; margin-bottom: 12px; display: block; }
+        .section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 20px; }
+        .checklist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+        .checklist-section { padding: 40px; background: linear-gradient(135deg, #181818 0%, #251018 100%); border: 1px solid #3a1822; border-radius: 8px; }
+        .checklist-section h3 { font-family: 'Playfair Display', serif; font-size: 28px; color: #fff; margin-bottom: 20px; font-weight: 700; }
+        .checklist-section ul { list-style: none; padding: 0; }
+        .checklist-section li { padding: 12px 0; padding-left: 32px; position: relative; font-size: 16px; color: #c89098; line-height: 1.6; }
+        .checklist-section li::before { content: '☐'; position: absolute; left: 0; font-size: 20px; color: #c8102e; }
+        .timeline-section { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 40px; }
+        .timeline-phase { padding: 40px; background: linear-gradient(135deg, #251018 0%, #181818 100%); border-left: 4px solid #c8102e; border-radius: 4px; }
+        .phase-label { font-size: 14px; color: #c8102e; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; }
+        .timeline-phase h3 { font-size: 22px; color: #fff; margin-bottom: 20px; font-weight: 600; }
+        .timeline-phase ul { list-style: none; padding: 0; }
+        .timeline-phase li { padding: 8px 0; padding-left: 24px; position: relative; font-size: 15px; color: #b07880; }
+        .timeline-phase li::before { content: '▸'; position: absolute; left: 0; color: #c8102e; }
+        .dark-section { background: #0a0304; color: #fff; padding: 80px 40px; margin: 40px 0; border-radius: 8px; }
+        .dark-section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; margin-bottom: 20px; }
+        .dark-cta { display: inline-block; padding: 16px 36px; background: #c8102e; color: #fff; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; border: 2px solid #c8102e; }
+        .dark-cta:hover { background: transparent; transform: translateX(4px); }
+        footer { background: #000; color: #fff; padding: 60px 40px; text-align: center; margin-top: 80px; }
+        footer p { font-size: 16px; margin-bottom: 12px; }
+        footer a { color: #c8102e; text-decoration: none; }
+        @media (max-width: 768px) {
+            .container, .hero, .section { padding: 40px 24px; }
+            .hero h1 { font-size: 42px; }
+            .section h2 { font-size: 36px; }
+            .checklist-grid, .timeline-section { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Your Moving Guide</div>
+            <h1>Moving Checklist & Timeline</h1>
+            <p class="hero-description">Moving is a complex process with countless details. Use this comprehensive checklist to stay organized from months before until after closing day.</p>
+            <a target="_blank" href="https://janet-kw-pages.vercel.app/moving-checklist-interactive.html" class="hero-cta">Download Checklist</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Stay Organized</span>
+                <h2>Complete Moving Checklist</h2>
+                <p style="font-size: 18px; color: #c89098; line-height: 1.8;">Print this checklist and check off items as you complete them. Organization ensures nothing falls through the cracks.</p>
+            </div>
+
+            <div class="checklist-grid">
+                <div class="checklist-section">
+                    <h3>8-12 Weeks Before</h3>
+                    <ul>
+                        <li>Get pre-approved for mortgage</li>
+                        <li>Research neighborhoods</li>
+                        <li>Begin packing non-essentials</li>
+                        <li>Request price quotes from movers</li>
+                        <li>Collect documents for closing</li>
+                        <li>Review homeowners insurance options</li>
+                        <li>Plan home inspections</li>
+                    </ul>
+                </div>
+
+                <div class="checklist-section">
+                    <h3>4-8 Weeks Before</h3>
+                    <ul>
+                        <li>Schedule movers or truck rental</li>
+                        <li>Obtain homeowners insurance quotes</li>
+                        <li>Book home inspection appointment</li>
+                        <li>Change address with employer</li>
+                        <li>Arrange for home improvements</li>
+                        <li>Plan furniture arrangement</li>
+                        <li>Start more serious packing</li>
+                    </ul>
+                </div>
+
+                <div class="checklist-section">
+                    <h3>2-4 Weeks Before</h3>
+                    <ul>
+                        <li>Confirm appraisal appointment</li>
+                        <li>Transfer utilities to new home</li>
+                        <li>Update address at bank/investments</li>
+                        <li>Notify insurance companies</li>
+                        <li>Return library books/rentals</li>
+                        <li>Clean out safety deposit box</li>
+                        <li>Label all boxes clearly</li>
+                    </ul>
+                </div>
+
+                <div class="checklist-section">
+                    <h3>1 Week Before</h3>
+                    <ul>
+                        <li>Confirm final walk-through date</li>
+                        <li>Pack essentials box</li>
+                        <li>Transfer prescriptions to new pharmacy</li>
+                        <li>Forward mail officially (USPS)</li>
+                        <li>Cancel cable/internet at old home</li>
+                        <li>Drain garden hose</li>
+                        <li>Take meter readings</li>
+                    </ul>
+                </div>
+
+                <div class="checklist-section">
+                    <h3>Moving Day</h3>
+                    <ul>
+                        <li>Do final walkthrough</li>
+                        <li>Check all cabinets/drawers</li>
+                        <li>Turn off lights</li>
+                        <li>Lock all windows/doors</li>
+                        <li>Verify utilities still work</li>
+                        <li>Take photos of empty home</li>
+                        <li>Get keys from escrow</li>
+                    </ul>
+                </div>
+
+                <div class="checklist-section">
+                    <h3>After Moving Day</h3>
+                    <ul>
+                        <li>Contact new home's utilities</li>
+                        <li>Update address everywhere</li>
+                        <li>Register to vote</li>
+                        <li>Update driver's license</li>
+                        <li>Register vehicle with new state</li>
+                        <li>Find new doctors/dentists</li>
+                        <li>Unpack gradually</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" style="background: linear-gradient(135deg, #111 0%, #1a0a0e 100%);">
+            <div class="section-header">
+                <span class="section-label">Timeline</span>
+                <h2>The Moving Timeline</h2>
+                <p style="font-size: 18px; color: #c89098; line-height: 1.8;">Understanding the timeline helps you prepare mentally and logistically for this major life event.</p>
+            </div>
+
+            <div class="timeline-section">
+                <div class="timeline-phase">
+                    <div class="phase-label">4-8 Weeks Out</div>
+                    <h3>Early Preparation</h3>
+                    <ul>
+                        <li>Get pre-approved</li>
+                        <li>Research neighborhoods</li>
+                        <li>Obtain mover quotes</li>
+                        <li>Schedule inspections</li>
+                        <li>Begin packing</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-phase">
+                    <div class="phase-label">2-4 Weeks Out</div>
+                    <h3>Active Preparation</h3>
+                    <ul>
+                        <li>Confirm all appointments</li>
+                        <li>Transfer utilities</li>
+                        <li>Update address</li>
+                        <li>Pack more aggressively</li>
+                        <li>Organize documents</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-phase">
+                    <div class="phase-label">1 Week - After</div>
+                    <h3>Final Push & Settling In</h3>
+                    <ul>
+                        <li>Final walk-through</li>
+                        <li>Moving day coordination</li>
+                        <li>Address change sweep</li>
+                        <li>Unpacking begins</li>
+                        <li>Welcome to new home!</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Pro Tips</span>
+                <h2>Making Your Move Smoother</h2>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px;">
+                <div>
+                    <h3 style="font-size: 20px; color: #fff; margin-bottom: 16px; font-weight: 600;">Packing Tips</h3>
+                    <ul style="list-style: none;">
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Pack room by room
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Label boxes clearly with room + contents
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Use color-coded tape per room
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Keep essentials box handy
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Don't overload boxes
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="font-size: 20px; color: #fff; margin-bottom: 16px; font-weight: 600;">Address Change Strategy</h3>
+                    <ul style="list-style: none;">
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Forward mail with USPS
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Update accounts before closing
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Update driver's license early
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Notify insurance companies
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">→</span>
+                            Change employment records
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="dark-section">
+        <span class="section-label" style="color: #c8102e;">Questions About Your Move?</span>
+        <h2>We're Here to Help</h2>
+        <p>Moving can feel overwhelming, but you're not alone. Let's discuss your timeline, concerns, and create a personalized moving plan.</p>
+        <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="dark-cta">Get Moving Support</a>
+    </div>
+
+   <footer style="margin-top:40px;text-align:center;border-top:1px solid #333;padding-top:20px;">
+<p>Janet Brailsford | Keller Williams Realty Atlanta Classic</p>
+
+<p>
+<a href="tel:+14049146695" style="color:#c8102e;text-decoration:none;">
+(404) 914-6695
+</a>
+&nbsp;|&nbsp;
+<a href="/cdn-cgi/l/email-protection#e48e858a81908696858d8897828b96808c8b898197a48f93ca878b89" style="color:#c8102e;text-decoration:none;

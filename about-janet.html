@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Janet | Janet Brailsford - Keller Williams Atlanta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: #f0d5d8; background: #0f0507; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+        .hero { padding: 80px 40px; background: linear-gradient(135deg, #0a0304 0%, #150810 100%); color: #fff; position: relative; overflow: hidden; }
+        .hero-content { max-width: 1000px; margin: 0 auto; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 64px; font-weight: 700; line-height: 1.1; color: #fff; margin-bottom: 16px; }
+        .hero-subtitle { font-size: 24px; color: #c8102e; font-weight: 500; margin-bottom: 20px; letter-spacing: 2px; text-transform: uppercase; }
+        .hero p { font-size: 20px; color: #ddd; max-width: 700px; line-height: 1.8; }
+        .section { padding: 80px 40px; background: #1a0a0e; margin: 40px 0; border-radius: 8px; }
+        .section-header { margin-bottom: 60px; max-width: 900px; }
+        .section-label { font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #c8102e; font-weight: 600; margin-bottom: 12px; display: block; }
+        .section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 20px; }
+        .section-description { font-size: 18px; color: #c89098; line-height: 1.8; }
+        .bio-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-top: 40px; }
+        .bio-text h3 { font-family: 'Playfair Display', serif; font-size: 36px; color: #fff; margin-bottom: 20px; font-weight: 700; }
+        .bio-text p { font-size: 18px; color: #c89098; line-height: 1.8; margin-bottom: 16px; }
+        .bio-image { background: linear-gradient(135deg, rgba(200,16,46,0.25) 0%, rgba(15,5,7,0.6) 100%); padding: 60px; border-radius: 8px; text-align: center; }
+        .bio-image-icon { font-size: 128px; margin-bottom: 20px; }
+        .stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; margin-top: 40px; }
+        .stat-box { padding: 40px; background: linear-gradient(135deg, #200e14 0%, #251018 100%); border-left: 4px solid #c8102e; border-radius: 4px; text-align: center; }
+        .stat-number { font-family: 'Playfair Display', serif; font-size: 48px; color: #c8102e; font-weight: 700; margin-bottom: 8px; }
+        .stat-label { font-size: 18px; color: #c89098; font-weight: 600; }
+        .credentials { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; margin-top: 40px; }
+        .credential { padding: 40px; background: linear-gradient(135deg, #251018 0%, #200e14 100%); border: 1px solid #3a1822; border-radius: 8px; }
+        .credential h3 { font-size: 22px; color: #fff; margin-bottom: 12px; font-weight: 600; }
+        .credential p { font-size: 16px; color: #b07880; line-height: 1.7; }
+        .values { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+        .value { padding: 40px; background: #251018; border-left: 4px solid #c8102e; border-radius: 4px; }
+        .value h3 { font-size: 22px; color: #fff; margin-bottom: 12px; font-weight: 600; }
+        .value p { font-size: 16px; color: #b07880; line-height: 1.7; }
+        .cta-section { background: linear-gradient(135deg, rgba(200,16,46,0.25) 0%, rgba(15,5,7,0.6) 100%); padding: 60px 40px; border-radius: 8px; text-align: center; margin: 40px 0; }
+        .cta-section h2 { font-family: 'Playfair Display', serif; font-size: 42px; color: #fff; margin-bottom: 16px; font-weight: 700; }
+        .cta-section p { font-size: 18px; color: #c89098; margin-bottom: 32px; max-width: 700px; margin-left: auto; margin-right: auto; }
+        .cta-button { display: inline-block; padding: 16px 36px; background: #c8102e; color: white; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; cursor: pointer; }
+        .cta-button:hover { background: #a00824; transform: translateY(-2px); box-shadow: 0 12px 32px rgba(200, 16, 46, 0.4); }
+        footer { background: #080203; color: #fff; padding: 60px 40px; text-align: center; margin-top: 80px; }
+        footer p { font-size: 16px; margin-bottom: 12px; }
+        footer a { color: #c8102e; text-decoration: none; }
+        @media (max-width: 768px) {
+            .container, .hero, .section { padding: 40px 24px; }
+            .hero h1 { font-size: 42px; }
+            .section h2 { font-size: 36px; }
+            .bio-grid, .stats, .values, .credentials { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Meet Your Real Estate Partner</div>
+            <h1>Janet Brailsford</h1>
+            <p>Dedicated to helping Atlanta buyers and sellers achieve their real estate goals with strategic insight, market expertise, and personalized service.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <div class="bio-grid">
+                <div class="bio-text">
+                    <h3>Your Trusted Atlanta Real Estate Expert</h3>
+                    <p>With years of experience and deep knowledge of Atlanta's diverse neighborhoods, Janet Brailsford helps clients navigate buying, selling, and investing in real estate with confidence.</p>
+                    <p>Janet's approach combines strategic market analysis, personal attention, and a commitment to understanding each client's unique goals. Whether you're a first-time buyer, seasoned investor, or preparing to sell, Janet brings expertise and dedication to every transaction.</p>
+                    <p>Based in Atlanta and serving the greater metropolitan area, Janet understands the nuances of different communities, market cycles, and negotiation strategies that result in successful outcomes.</p>
+                </div>
+                <div class="bio-image">
+                    <img src="https://dims.web.production.kw-prod.brightspot.cloud/dims4/default/27bc7d1/2147483647/resize/x500%3E/quality/90/?url=https%3A%2F%2Fstatic.kw.com%2F4c%2Fa3%2Fbf701d1d4347a0d18cff3ff37cc2%2Fresizer.jpg" alt="Janet Brailsford" style="width: 100%; max-width: 300px; height: auto; border-radius: 8px; margin-bottom: 20px;">
+                    <p style="font-size: 18px; color: #c89098; font-weight: 600;">Janet Brailsford<br/>Keller Williams Atlanta Classic</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" style="background: linear-gradient(135deg, #1e0c10 0%, #1a0a0e 100%);">
+            <div class="section-header">
+                <span class="section-label">By the Numbers</span>
+                <h2>Janet's Track Record</h2>
+            </div>
+
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Transactions Completed<br/>Strong closing rate</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">$75M+</div>
+                    <div class="stat-label">Total Sales Volume<br/>Growing annually</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Client Satisfaction<br/>Highly recommended</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Expertise & Credentials</span>
+                <h2>Professional Qualifications</h2>
+                <p class="section-description">Continuous education and professional development ensure Janet stays current with market trends, regulations, and best practices.</p>
+            </div>
+
+            <div class="credentials">
+                <div class="credential">
+                    <h3>🏆 Realtor® Designation</h3>
+                    <p>Active member of the National Association of Realtors, committed to the Code of Ethics and professional standards.</p>
+                </div>
+                <div class="credential">
+                    <h3>📍 Georgia Licensed Realtor</h3>
+                    <p>Licensed and in good standing with the Georgia Real Estate Commission, authorized to facilitate sales and leases.</p>
+                </div>
+                <div class="credential">
+                    <h3>🏅 Keller Williams Elite Agent</h3>
+                    <p>Recognized for sales excellence, client service, and market leadership within the Keller Williams network.</p>
+                </div>
+                <div class="credential">
+                    <h3>💼 Strategic Marketing Expertise</h3>
+                    <p>Specializes in digital marketing, visual presentation, and strategic positioning to maximize home value and buyer appeal.</p>
+                </div>
+                <div class="credential">
+                    <h3>🔍 Market Analysis Specialist</h3>
+                    <p>Uses data-driven insights to provide competitive market analysis, accurate pricing, and strategic recommendations.</p>
+                </div>
+                <div class="credential">
+                    <h3>🎓 Continuous Education</h3>
+                    <p>Maintains advanced certifications and stays current with market trends, technology, and industry best practices.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">What Janet Values</span>
+                <h2>Core Principles</h2>
+                <p class="section-description">These principles guide every transaction and relationship Janet builds with clients.</p>
+            </div>
+
+            <div class="values">
+                <div class="value">
+                    <h3>✓ Transparency</h3>
+                    <p>Clear communication about market conditions, realistic expectations, and honest assessments of every property. You deserve to know exactly what to expect.</p>
+                </div>
+                <div class="value">
+                    <h3>✓ Client-Centered Service</h3>
+                    <p>Your goals drive every decision. Whether buying, selling, or investing, Janet works to understand your priorities and deliver results that align with your vision.</p>
+                </div>
+                <div class="value">
+                    <h3>✓ Strategic Expertise</h3>
+                    <p>Data-driven decisions informed by market analysis, comparable sales, and neighborhood insights. Strategy matters more than luck.</p>
+                </div>
+                <div class="value">
+                    <h3>✓ Long-Term Relationships</h3>
+                    <p>Real estate is often about life changes. Janet values relationships that extend beyond transactions, supporting clients' evolving needs over time.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Community Commitment</span>
+                <h2>Beyond Real Estate</h2>
+                <p class="section-description">Janet believes in giving back to the Atlanta community and supporting local initiatives that strengthen neighborhoods and support families.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px;">
+                <div style="padding: 40px; background: #251018; border-radius: 8px;">
+                    <h3 style="font-size: 22px; color: #fff; margin-bottom: 16px; font-weight: 600;">Local Involvement</h3>
+                    <p style="font-size: 16px; color: #b07880; line-height: 1.7; margin-bottom: 16px;">Active in Atlanta's business community, supporting local organizations, schools, and neighborhood initiatives that strengthen our city.</p>
+                </div>
+                <div style="padding: 40px; background: #251018; border-radius: 8px;">
+                    <h3 style="font-size: 22px; color: #fff; margin-bottom: 16px; font-weight: 600;">Giving Back</h3>
+                    <p style="font-size: 16px; color: #b07880; line-height: 1.7; margin-bottom: 16px;">Committed to supporting nonprofit organizations and community causes that align with values of education, opportunity, and community building.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready to Work Together?</h2>
+        <p>Whether buying, selling, or investing, Janet is here to guide you through every step with expertise, honesty, and personalized attention. Let's discuss your goals.</p>
+        <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="cta-button">Schedule a Consultation</a>
+    </div>
+
+    <div class="container">
+        <div class="section" style="background: #0a0304; color: #fff; text-align: center;">
+            <h2 style="color: #fff; margin-bottom: 24px; font-family: 'Playfair Display', serif; font-size: 42px; font-weight: 700;">Let's Connect</h2>
+            <p style="font-size: 18px; color: #ddd; margin-bottom: 32px;">Have questions? Ready to explore your real estate goals? Janet is ready to help.</p>
+            <div>
+                <p>
+<a href="tel:+14049146695" style="color:#c8102e;text-decoration:none;">
+(404) 914-6695
+</a>
+&nbsp;|&nbsp;
+<a href="/cdn-cgi/l/email-protection#9ff5fef1faebfdedfef6f3ecf9f0edfbf7f0f2faecdff4e8b1fcf0f2" style="color:#c8102e;text-decoration:none;">
+<span class="__cf_email__" data-cfemail="c0aaa1aea5b4a2b2a1a9acb3a6afb2a4a8afada5b380abb7eea3afad">[email&#160;protected]</span>
+</a>
+</p>
+
+                <p style="font-size: 14px; color: #8a5560; margin-top: 32px;">Keller Williams Atlanta Classic<br/>Serving the Greater Atlanta Area</p>
+            </div>
+        </div>
+    </div>
+
+   <footer style="margin-top:40px;text-align:center;border-top:1px solid #3a1822;padding-top:20px;color:#fff;">
+
+<p>Janet Brailsford | Keller Williams Realty Atlanta Classic</p>
+
+<p>
+<a href="tel:+14049146695" style="color:#c8102e;text-decoration:none;">
+(404) 914-6695
+</a>
+&

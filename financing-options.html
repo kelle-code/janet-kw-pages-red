@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financing Options | Janet Brailsford - Keller Williams Atlanta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: #f0d5d8; background: #0f0507; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+        .hero { padding: 120px 40px; background: linear-gradient(135deg, #1a0208 0%, #2d0a12 50%, #0f0507 100%); position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -10%; width: 600px; height: 600px; background: #c8102e; border-radius: 50%; opacity: 0.15; z-index: 0; }
+        .hero-content { max-width: 1000px; margin: 0 auto; position: relative; z-index: 1; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 68px; font-weight: 700; line-height: 1.1; color: #fff; margin-bottom: 24px; }
+        .hero-subtitle { font-size: 24px; color: #c8102e; font-weight: 500; margin-bottom: 32px; letter-spacing: 2px; text-transform: uppercase; }
+        .hero-description { font-size: 18px; color: #d4a5ab; max-width: 700px; margin-bottom: 48px; line-height: 1.8; }
+        .hero-cta { display: inline-block; padding: 16px 36px; background: #c8102e; color: white; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; cursor: pointer; }
+        .hero-cta:hover { background: #a00824; transform: translateY(-2px); box-shadow: 0 12px 32px rgba(200, 16, 46, 0.4); }
+        .section { padding: 80px 40px; background: #1a0a0e; margin: 40px 0; border-radius: 8px; }
+        .section-header { margin-bottom: 60px; max-width: 800px; }
+        .section-label { font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #c8102e; font-weight: 600; margin-bottom: 12px; display: block; }
+        .section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 20px; }
+        .section-description { font-size: 18px; color: #c89098; line-height: 1.8; }
+        .comparison-table { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 40px; }
+        .comparison-table th { background: #0a0304; color: #fff; padding: 20px; text-align: left; font-size: 16px; font-weight: 600; }
+        .comparison-table td { padding: 24px 20px; border-bottom: 1px solid #3a1822; font-size: 16px; }
+        .comparison-table tr:last-child td { border-bottom: none; }
+        .comparison-table tr:nth-child(even) { background: #251018; }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; margin-top: 40px; }
+        .feature-card { padding: 40px; background: linear-gradient(135deg, #251018 0%, #200e14 100%); border: 1px solid #3a1822; border-radius: 8px; transition: all 0.3s ease; }
+        .feature-card:hover { border-color: #c8102e; box-shadow: 0 12px 32px rgba(200, 16, 46, 0.1); }
+        .feature-card h3 { font-family: 'Playfair Display', serif; font-size: 28px; color: #fff; margin-bottom: 16px; font-weight: 700; }
+        .feature-card p { font-size: 16px; color: #b07880; line-height: 1.7; }
+        .highlight-box { background: linear-gradient(135deg, rgba(200,16,46,0.25) 0%, rgba(15,5,7,0.6) 100%); border-left: 4px solid #c8102e; padding: 32px; border-radius: 4px; margin: 40px 0; }
+        .highlight-box h3 { font-size: 22px; color: #fff; margin-bottom: 12px; font-weight: 600; }
+        .highlight-box p { font-size: 16px; color: #b07880; line-height: 1.7; }
+        .dark-section { background: #0a0304; color: #fff; padding: 80px 40px; margin: 40px 0; border-radius: 8px; }
+        .dark-section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; margin-bottom: 20px; }
+        .dark-cta { display: inline-block; padding: 16px 36px; background: #c8102e; color: #fff; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; border: 2px solid #c8102e; }
+        .dark-cta:hover { background: transparent; transform: translateX(4px); }
+        footer { background: #080203; color: #fff; padding: 60px 40px; text-align: center; margin-top: 80px; }
+        footer p { font-size: 16px; margin-bottom: 12px; }
+        footer a { color: #c8102e; text-decoration: none; }
+        @media (max-width: 768px) {
+            .container, .hero, .section { 
+                padding: 40px 24px; 
+            }
+            .hero h1 { 
+                font-size: 42px; 
+            }
+            .section h2 { 
+                font-size: 36px; 
+            }
+            .feature-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Financing Strategies</div>
+            <h1>Find the Right Mortgage for You</h1>
+            <p class="hero-description">Your mortgage is a long-term commitment. Understanding your options helps you choose financing that aligns with your goals, timeline, and financial situation.</p>
+            <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="hero-cta">Explore Your Options</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Loan Types</span>
+                <h2>Compare Your Mortgage Options</h2>
+                <p class="section-description">Different loans suit different situations. Here's a breakdown of the most common types available to Atlanta homebuyers.</p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>30-Year Fixed</h3>
+                    <p>The most popular choice. Your interest rate is locked for the entire 30 years, providing predictable monthly payments and peace of mind.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>15-Year Fixed</h3>
+                    <p>Build equity faster with a shorter timeline and lower interest rate. Perfect if you can afford higher monthly payments.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>5/1 ARM</h3>
+                    <p>Start with a lower rate for 5 years, then adjust annually. Great if you plan to sell or refinance before rates adjust.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>FHA Loans</h3>
+                    <p>Government-backed loans with lower down payments and credit requirements. Ideal for first-time buyers with limited savings.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>VA Loans</h3>
+                    <p>For military service members with no down payment requirement. Competitive rates and favorable terms reflect your service.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>USDA Loans</h3>
+                    <p>For rural properties with no down payment required. Low rates and accessible terms for qualifying properties and borrowers.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Quick Comparison</span>
+                <h2>Fixed vs. Adjustable Rate Mortgages</h2>
+            </div>
+
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Fixed-Rate Mortgage</th>
+                        <th>Adjustable-Rate Mortgage (ARM)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Interest Rate</strong></td>
+                        <td>Stays the same for life of loan</td>
+                        <td>Starts low, adjusts periodically</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Monthly Payment</strong></td>
+                        <td>Never changes (principal/interest)</td>
+                        <td>Increases when rate adjusts</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Initial Rate</strong></td>
+                        <td>Typically higher</td>
+                        <td>Typically lower</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Best For</strong></td>
+                        <td>Buyers planning to stay long-term</td>
+                        <td>Buyers planning to sell/refinance</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Payment Predictability</strong></td>
+                        <td>Completely predictable</td>
+                        <td>Unpredictable after rate period ends</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Risk Level</strong></td>
+                        <td>Low—locked protection</td>
+                        <td>Higher—rates could increase significantly</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Understanding Costs</span>
+                <h2>What Affects Your Interest Rate</h2>
+                <p class="section-description">Several factors influence the interest rate lenders offer you. Understanding these helps you qualify for the best possible terms.</p>
+            </div>
+
+            <div class="highlight-box">
+                <h3>Credit Score</h3>
+                <p>Your credit score is one of the most important factors. A strong score (740+) can save you thousands over the life of your loan. Lenders reward good credit management.</p>
+            </div>
+
+            <div class="highlight-box">
+                <h3>Down Payment</h3>
+                <p>A larger down payment (20%+) shows lenders you have skin in the game. It can lower your interest rate and eliminate PMI requirements entirely.</p>
+            </div>
+
+            <div class="highlight-box">
+                <h3>Debt-to-Income Ratio</h3>
+                <p>Lenders want to see that your total monthly debt (including your new mortgage) doesn't exceed 43% of your gross monthly income.</p>
+            </div>
+
+            <div class="highlight-box">
+                <h3>Employment History</h3>
+                <p>Stable employment (2+ years in current field) demonstrates reliability. Recent job changes may require additional documentation.</p>
+            </div>
+
+            <div class="highlight-box">
+                <h3>Loan Type & Term</h3>
+                <p>15-year mortgages typically have lower rates than 30-year loans. Fixed rates are higher than ARMs initially, but provide long-term security.</p>
+            </div>
+        </div>
+
+        <div class="section" style="background: linear-gradient(135deg, #1e0c10 0%, #1a0a0e 100%);">
+            <div class="section-header">
+                <span class="section-label">Pro Tips</span>
+                <h2>Maximize Your Financial Position</h2>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px;">
+                <div>
+                    <h3 style="font-size: 20px; color: #fff; margin-bottom: 12px; font-weight: 600;">Before Applying</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">✓</span>
+                            Check your credit score
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">✓</span>
+                            Pay down existing debt
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">✓</span>
+                            Save for larger down payment
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">✓</span>
+                            Avoid new credit applications
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="font-size: 20px; color: #fff; margin-bottom: 12px; font-weight: 600;">After Loan Approval</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">✓</span>
+                            Lock your interest rate
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">✓</span>
+                            Don't make major changes
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">✓</span>
+                            Review closing costs carefully
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">✓</span>
+                            Shop rates with multiple lenders
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="dark-section">
+        <span class="section-label" style="color: #c8102e;">Questions About Financing?</span>
+        <h2>Let's Find Your Best Options</h2>
+        <p>Every situation is unique. Let's discuss your financial goals, timeline, and explore which loan type makes the most sense for you.</p>
+        <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="dark-cta">Connect With a Lender</a>
+    </div>
+
+    <footer style="margin-top:40px;text-align:center;border-top:1px solid #3a1822;padding-top:20px;">
+<p>Janet Brailsford | Keller Williams Realty Atlanta Classic</p>
+
+<p>
+<a href="tel:+14049146695" style="color:#c8102e;text-decoration:none;">
+(404) 914-6695
+</a>
+&nbsp;|&nbsp;
+<a href="/cdn-cgi/l/email-protection#f19b909f9485938390989d82979e8395999e9c9482b19a86df929e9c" style="color:#c8102e;text-decoration:none;

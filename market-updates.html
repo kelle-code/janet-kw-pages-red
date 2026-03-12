@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Updates | Janet Brailsford - Keller Williams Atlanta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: #f0d5d8; background: #0f0507; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+        .hero { padding: 120px 40px; background: linear-gradient(135deg, #1a0208 0%, #2d0a12 50%, #0f0507 100%); position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -10%; width: 600px; height: 600px; background: #c8102e; border-radius: 50%; opacity: 0.15; z-index: 0; }
+        .hero-content { max-width: 1000px; margin: 0 auto; position: relative; z-index: 1; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 68px; font-weight: 700; line-height: 1.1; color: #fff; margin-bottom: 24px; }
+        .hero-subtitle { font-size: 24px; color: #c8102e; font-weight: 500; margin-bottom: 32px; letter-spacing: 2px; text-transform: uppercase; }
+        .hero-description { font-size: 18px; color: #d4a5ab; max-width: 700px; margin-bottom: 48px; line-height: 1.8; }
+        .hero-cta { display: inline-block; padding: 16px 36px; background: #c8102e; color: white; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; cursor: pointer; }
+        .hero-cta:hover { background: #a00824; transform: translateY(-2px); box-shadow: 0 12px 32px rgba(200, 16, 46, 0.4); }
+        .section { padding: 80px 40px; background: #1a0a0e; margin: 40px 0; border-radius: 8px; }
+        .section-header { margin-bottom: 60px; max-width: 800px; }
+        .section-label { font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #c8102e; font-weight: 600; margin-bottom: 12px; display: block; }
+        .section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 20px; }
+        .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 40px; }
+        .metric { padding: 40px; background: linear-gradient(135deg, #200e14 0%, #251018 100%); border: 1px solid #3a1822; border-radius: 8px; text-align: center; }
+        .metric-number { font-family: 'Playfair Display', serif; font-size: 48px; color: #c8102e; font-weight: 700; margin-bottom: 8px; }
+        .metric-label { font-size: 16px; color: #c89098; font-weight: 600; margin-bottom: 8px; }
+        .metric-change { font-size: 14px; color: #b07880; }
+        .insights { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+        .insight { padding: 40px; background: linear-gradient(135deg, #251018 0%, #200e14 100%); border-left: 4px solid #c8102e; border-radius: 4px; }
+        .insight h3 { font-size: 22px; color: #fff; margin-bottom: 12px; font-weight: 600; }
+        .insight p { font-size: 16px; color: #b07880; line-height: 1.7; }
+        .trend { padding: 40px; background: #251018; border-radius: 8px; margin-bottom: 24px; border-left: 4px solid #c8102e; }
+        .trend-icon { font-size: 32px; margin-bottom: 12px; }
+        .trend h3 { font-size: 22px; color: #fff; margin-bottom: 12px; font-weight: 600; }
+        .trend p { font-size: 16px; color: #b07880; line-height: 1.7; }
+        .dark-section { background: #0a0304; color: #fff; padding: 80px 40px; margin: 40px 0; border-radius: 8px; }
+        .dark-section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; margin-bottom: 20px; }
+        .dark-cta { display: inline-block; padding: 16px 36px; background: #c8102e; color: #fff; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; border: 2px solid #c8102e; }
+        .dark-cta:hover { background: transparent; transform: translateX(4px); }
+        footer { background: #080203; color: #fff; padding: 60px 40px; text-align: center; margin-top: 80px; }
+        footer p { font-size: 16px; margin-bottom: 12px; }
+        footer a { color: #c8102e; text-decoration: none; }
+        @media (max-width: 768px) {
+            .container, .hero, .section { 
+                padding: 40px 24px; 
+            }
+            .hero h1 { 
+                font-size: 42px; 
+            }
+            .section h2 { 
+                font-size: 36px; 
+            }
+            .metrics { 
+                grid-template-columns: 1fr !important; 
+            }
+            .insights { 
+                grid-template-columns: 1fr !important; 
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Real Estate Intelligence</div>
+            <h1>Atlanta Market Insights</h1>
+            <p class="hero-description">Understanding current market conditions helps you make informed decisions—whether buying, selling, or investing. Here's what's happening in Atlanta real estate right now.</p>
+            <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="hero-cta">Discuss Market Strategy</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Current Conditions</span>
+                <h2>Atlanta Market Snapshot</h2>
+                <p style="font-size: 18px; color: #c89098; line-height: 1.8;">These metrics represent current market conditions. This data helps us price strategically and position your home competitively.</p>
+            </div>
+
+            <div class="metrics">
+                <div class="metric">
+                    <div class="metric-number">$425K</div>
+                    <div class="metric-label">Median Home Price</div>
+                    <div class="metric-change">↑ 3.2% YoY</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-number">52</div>
+                    <div class="metric-label">Days on Market</div>
+                    <div class="metric-change">↓ 8 days YoY</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-number">2.8K</div>
+                    <div class="metric-label">Active Listings</div>
+                    <div class="metric-change">↑ 12% YoY</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-number">1.1M</div>
+                    <div class="metric-label">Population Growth</div>
+                    <div class="metric-change">Strong inbound migration</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" style="background: linear-gradient(135deg, #1e0c10 0%, #1a0a0e 100%);">
+            <div class="section-header">
+                <span class="section-label">Market Trends</span>
+                <h2>What's Driving the Market</h2>
+                <p style="font-size: 18px; color: #c89098; line-height: 1.8;">Several factors influence Atlanta's real estate dynamics. Understanding these helps position your decision strategically.</p>
+            </div>
+
+            <div class="trend">
+                <div class="trend-icon">📈</div>
+                <h3>Strong Buyer Demand</h3>
+                <p>Atlanta's robust job market and quality of life continue attracting new residents. Population growth supports sustained demand and appreciation potential.</p>
+            </div>
+
+            <div class="trend">
+                <div class="trend-icon">🏡</div>
+                <h3>Inventory Stabilization</h3>
+                <p>After years of shortage, inventory is stabilizing. Buyers have more choices, but well-priced homes still sell quickly in competitive neighborhoods.</p>
+            </div>
+
+            <div class="trend">
+                <div class="trend-icon">💰</div>
+                <h3>Interest Rate Environment</h3>
+                <p>Current interest rates influence affordability and buyer purchasing power. Even small rate changes impact monthly payments and buyer activity.</p>
+            </div>
+
+            <div class="trend">
+                <div class="trend-icon">🔄</div>
+                <h3>Neighborhood Gentrification</h3>
+                <p>Emerging neighborhoods see revitalization and investment. Areas like East Atlanta, West Atlanta, and South Atlanta show strong appreciation potential.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Market Analysis</span>
+                <h2>Buyer vs. Seller Advantage</h2>
+                <p style="font-size: 18px; color: #c89098; line-height: 1.8;">Different market conditions favor different participants. Here's how the current market stacks up.</p>
+            </div>
+
+            <div class="insights">
+                <div class="insight">
+                    <h3>🏘️ Sellers Advantage</h3>
+                    <p>With steady demand and limited inventory in many neighborhoods, sellers maintain leverage. Well-priced homes in desirable areas generate competitive offers.</p>
+                </div>
+                <div class="insight">
+                    <h3>🔍 Buyers Opportunity</h3>
+                    <p>Increased inventory gives buyers more options and negotiating power. Buyers with pre-approval and flexibility can negotiate favorable terms.</p>
+                </div>
+                <div class="insight">
+                    <h3>💡 Investors Watch</h3>
+                    <p>Emerging neighborhoods offer strong upside potential. Multi-family properties and renovation projects attract investor attention and capital.</p>
+                </div>
+                <div class="insight">
+                    <h3>🎯 Pricing Strategy</h3>
+                    <p>Competitive pricing remains critical. Overpriced homes sit; well-priced homes attract multiple offers. Data-driven pricing is essential.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Forward Outlook</span>
+                <h2>What's Next for Atlanta</h2>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px;">
+                <div>
+                    <h3 style="font-size: 20px; color: #fff; margin-bottom: 16px; font-weight: 600;">Growth Drivers</h3>
+                    <ul style="list-style: none;">
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Continued tech industry expansion
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Major corporate relocations
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Improved infrastructure investments
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Neighborhood development & renewal
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Education & university expansion
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="font-size: 20px; color: #fff; margin-bottom: 16px; font-weight: 600;">Opportunity Areas</h3>
+                    <ul style="list-style: none;">
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            West Atlanta revitalization
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            East Atlanta Village growth
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Beltline expansion impact
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Midtown continued strength
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Buckhead premium positioning
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="dark-section">
+        <span class="section-label" style="color: #c8102e;">Current Market Analysis</span>
+        <h2>How Should You Position Your Move?</h2>
+        <p>Market conditions should inform your strategy. Let's discuss whether buying, selling, or investing makes sense for your timeline and goals.</p>
+        <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="dark-cta">Schedule Market Strategy Call</a>
+    </div>
+
+   <footer style="margin-top:40px;text-align:center;border-top:1px solid #3a1822;padding-top:20px;">
+<p>Janet Brailsford | Keller Williams Realty Atlanta Classic</p>
+
+<p>
+<a href="tel:+14049146695" style="color:#c8102e;text-decoration:none;">
+(404) 914-6695
+</a>
+&nbsp;|&nbsp;
+<a href="/cdn-cgi/l/email-protection#4228232c27362030232b2e31242d30262a2d2f27310229356c212d2f" style="color:#c8102e;text-decoration:none;

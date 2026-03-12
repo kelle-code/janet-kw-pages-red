@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Value Discovery | Janet Brailsford - Keller Williams Atlanta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #f0d5d8;
+            background: #0f0507;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 120px 40px;
+            background: linear-gradient(135deg, #1a0208 0%, #2d0a12 50%, #0f0507 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: #c8102e;
+            border-radius: 50%;
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 68px;
+            font-weight: 700;
+            line-height: 1.1;
+            color: #fff;
+            margin-bottom: 24px;
+        }
+
+        .hero-subtitle {
+            font-size: 24px;
+            color: #c8102e;
+            font-weight: 500;
+            margin-bottom: 32px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero-description {
+            font-size: 18px;
+            color: #d4a5ab;
+            max-width: 700px;
+            margin-bottom: 48px;
+            line-height: 1.8;
+        }
+
+        /* WIDGET SECTION */
+        .widget-section {
+            padding: 80px 40px;
+            background: #1a0a0e;
+            margin: 40px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 16px rgba(200,16,46,0.15);
+        }
+
+        .widget-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .widget-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #f0d5d8;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .widget-description {
+            font-size: 16px;
+            color: #b07880;
+            text-align: center;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* CLOUDCMA WIDGET IFRAME */
+        .cma-widget-wrapper {
+            background: #1a0a0e;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            min-height: auto;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .cma-widget-wrapper iframe {
+            width: 100%;
+            min-height: 800px;
+            border: none;
+            display: block;
+        }
+
+        /* INFO CARDS */
+        .info-section {
+            padding: 60px 40px;
+            background: linear-gradient(135deg, #1c0b0f 0%, #1a0a0e 100%);
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+            margin-top: 40px;
+        }
+
+        .info-card {
+            padding: 32px;
+            background: #1a0a0e;
+            border-left: 4px solid #c8102e;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            box-shadow: 0 8px 24px rgba(200, 16, 46, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .info-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: #f0d5d8;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .info-card p {
+            font-size: 16px;
+            color: #b07880;
+            line-height: 1.7;
+        }
+
+        /* CTA SECTION */
+        .cta-section {
+            background: #0a0304;
+            color: white;
+            padding: 80px 40px;
+            margin: 60px 0 0 0;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            color: #ccc;
+            margin-bottom: 32px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 16px 40px;
+            background: #c8102e;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid #c8102e;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            transform: translateX(4px);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #080203;
+            color: #fff;
+            padding: 60px 40px;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        footer p {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        footer a {
+            color: #c8102e;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .container, .hero, .widget-section, .info-section {
+                padding: 40px 24px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .widget-title {
+                font-size: 32px;
+            }
+
+            .cma-widget-wrapper,
+            .cma-widget-wrapper iframe {
+                min-height: 600px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-section {
+                padding: 60px 24px;
+            }
+
+            .cta-section h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Discover Your Home's Value</div>
+            <h1>What's Your Home Worth?</h1>
+            <p class="hero-description">Get an instant estimate of your home's market value using the latest comparable sales data. Our advanced home valuation tool provides accurate, data-driven insights powered by MLS data.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="widget-section">
+            <div class="widget-container">
+                <h2 class="widget-title">Get Your Free Home Estimate</h2>
+                <p class="widget-description">Simply enter your property information below to receive an instant valuation based on current market data and recent comparable sales in your area.</p>
+                
+                <!-- CLOUDCMA WIDGET BUTTON -->
+                <div class="cma-widget-wrapper" style="text-align: center; padding: 40px 40px; background: linear-gradient(135deg, #1a0208 0%, #2d0a12 50%, #0f0507 100%); border-radius: 8px;">
+                    <h3 style="font-family: 'Playfair Display', serif; font-size: 32px; color: #f0d5d8; margin-bottom: 16px;">Ready to Get Your Estimate?</h3>
+                    <p style="font-size: 16px; color: #b07880; margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto;">Click below to access our home valuation tool and get an instant estimate based on current MLS data.</p>
+                    <a href="http://app.cloudcma.com/api_widget/4a4e0891ba6749adec54af271be2cbda/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" class="cta-button" style="display: inline-block; padding: 16px 48px; background: #c8102e; color: white; text-decoration: none; border-radius: 4px; font-weight: 600; font-size: 18px; border: 2px solid #c8102e; transition: all 0.3s;">
+                        Get Your Home Estimate →
+                    </a>
+                    <p style="font-size: 13px; color: #8a5560; margin-top: 12px;">Opens in a new window</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <div class="container">
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 42px; color: #f0d5d8; margin-bottom: 12px; text-align: center;">Why Know Your Home's Value?</h2>
+                <p style="text-align: center; color: #b07880; font-size: 16px; max-width: 700px; margin: 0 auto 40px;">Understanding your home's market value is crucial for making informed financial decisions.</p>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>📊 Accurate Pricing</h3>
+                        <p>Get data-driven valuation based on recent comparable sales, market trends, and property characteristics in your neighborhood.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>💰 Financial Planning</h3>
+                        <p>Make informed decisions about refinancing, home equity lines of credit, or determining the right selling price.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🏘️ Market Intelligence</h3>
+                        <p>Understand how your property compares to similar homes in your area and track market appreciation over time.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🔍 Confidence</h3>
+                        <p>Move forward with confidence knowing your home's true market value based on professional MLS data.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready for a Detailed Market Analysis?</h2>
+        <p>While this tool provides a quick estimate, I can offer a comprehensive Comparative Market Analysis (CMA) and professional consultation tailored to your specific situation.</p>
+        <a href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" target="_blank" class="cta-button">Schedule a Consultation</a>
+    </div>
+
+   <footer style="margin-top:40px;text-align:center;border-top:1px solid #3a1822;padding-top:20px;">
+<p>Janet Brailsford | Keller Williams Realty Atlanta Classic</p>
+
+<p>
+<a href="tel:+14049146695" style="color:#c8102e;text-decoration:none;">
+(404) 914-6695
+</a>
+&nbsp;|&nbsp;
+<a href="/cdn-cgi/l/email-protection#2f454e414a5b4d5d4e46435c49405d4b4740424a5c6f4458014c4042" style="color:#c8102e;text-decoration:none;

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neighborhoods | Janet Brailsford - Keller Williams Atlanta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: #f0d5d8; background: #0f0507; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+        .hero { padding: 120px 40px; background: linear-gradient(135deg, #1a0208 0%, #2d0a12 50%, #0f0507 100%); position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -10%; width: 600px; height: 600px; background: #c8102e; border-radius: 50%; opacity: 0.15; z-index: 0; }
+        .hero-content { max-width: 1000px; margin: 0 auto; position: relative; z-index: 1; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 68px; font-weight: 700; line-height: 1.1; color: #fff; margin-bottom: 24px; }
+        .hero-subtitle { font-size: 24px; color: #c8102e; font-weight: 500; margin-bottom: 32px; letter-spacing: 2px; text-transform: uppercase; }
+        .hero-description { font-size: 18px; color: #d4a5ab; max-width: 700px; margin-bottom: 48px; line-height: 1.8; }
+        .hero-cta { display: inline-block; padding: 16px 36px; background: #c8102e; color: white; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; cursor: pointer; }
+        .hero-cta:hover { background: #a00824; transform: translateY(-2px); box-shadow: 0 12px 32px rgba(200, 16, 46, 0.4); }
+        .section { padding: 80px 40px; background: #1a0a0e; margin: 40px 0; border-radius: 8px; }
+        .section-header { margin-bottom: 60px; max-width: 800px; }
+        .section-label { font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #c8102e; font-weight: 600; margin-bottom: 12px; display: block; }
+        .section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 20px; }
+        .neighborhood-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; margin-top: 40px; }
+        .neighborhood-card { padding: 40px; background: linear-gradient(135deg, #251018 0%, #200e14 100%); border: 1px solid #3a1822; border-radius: 8px; transition: all 0.3s ease; }
+        .neighborhood-card:hover { border-color: #c8102e; box-shadow: 0 12px 32px rgba(200, 16, 46, 0.1); }
+        .neighborhood-card h3 { font-family: 'Playfair Display', serif; font-size: 28px; color: #fff; margin-bottom: 8px; font-weight: 700; }
+        .vibe { font-size: 14px; color: #c8102e; font-weight: 600; margin-bottom: 16px; letter-spacing: 1px; text-transform: uppercase; }
+        .neighborhood-card p { font-size: 16px; color: #b07880; line-height: 1.7; margin-bottom: 20px; }
+        .highlights { list-style: none; padding: 0; font-size: 14px; }
+        .highlights li { padding: 6px 0; padding-left: 20px; position: relative; color: #c89098; }
+        .highlights li::before { content: '•'; position: absolute; left: 0; color: #c8102e; font-weight: bold; }
+        .dark-section { background: #0a0304; color: #fff; padding: 80px 40px; margin: 40px 0; border-radius: 8px; }
+        .dark-section h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; margin-bottom: 20px; }
+        .dark-cta { display: inline-block; padding: 16px 36px; background: #c8102e; color: #fff; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s ease; border: 2px solid #c8102e; }
+        .dark-cta:hover { background: transparent; transform: translateX(4px); }
+        footer { background: #080203; color: #fff; padding: 60px 40px; text-align: center; margin-top: 80px; }
+        footer p { font-size: 16px; margin-bottom: 12px; }
+        footer a { color: #c8102e; text-decoration: none; }
+        @media (max-width: 768px) {
+            .container, .hero, .section { 
+                padding: 40px 24px; 
+            }
+            .hero h1 { 
+                font-size: 42px; 
+            }
+            .section h2 { 
+                font-size: 36px; 
+            }
+            .neighborhood-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Explore Atlanta</div>
+            <h1>Find Your Perfect Neighborhood</h1>
+            <p class="hero-description">Atlanta's neighborhoods offer diverse lifestyles, architectural styles, and price points. Whether you seek urban walkability, suburban comfort, or exclusive enclaves, we'll help you find your community.</p>
+            <a href="#contact" class="hero-cta">Schedule a Neighborhood Tour</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Atlanta Communities</span>
+                <h2>Popular Neighborhoods</h2>
+                <p style="font-size: 18px; color: #c89098; line-height: 1.8;">Each neighborhood tells its own story. Discover communities that match your lifestyle, budget, and dreams.</p>
+            </div>
+
+            <div class="neighborhood-grid">
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Buckhead%2C%20Atlanta%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Buckhead</h3>
+                        <div class="vibe">Luxury & Sophistication</div>
+                        <p>Atlanta's most prestigious address. Elegant estates, upscale shopping, fine dining, and exclusive golf clubs. Perfect for luxury seekers.</p>
+                        <ul class="highlights">
+                            <li>Tree-lined streets & grand homes</li>
+                            <li>Shopping & dining excellence</li>
+                            <li>Strong appreciation potential</li>
+                            <li>Top-rated schools</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Buckhead Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Midtown%2C%20Atlanta%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Midtown</h3>
+                        <div class="vibe">Urban & Vibrant</div>
+                        <p>Heart of Atlanta's culture and nightlife. Trendy condos, walkable streets, thriving arts scene, and cosmopolitan energy. Great for young professionals.</p>
+                        <ul class="highlights">
+                            <li>Walkable urban lifestyle</li>
+                            <li>Arts & cultural venues</li>
+                            <li>Diverse dining options</li>
+                            <li>Growing appreciation</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Midtown Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Virginia-Highland%2C%20Atlanta%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Virginia-Highland</h3>
+                        <div class="vibe">Charming & Historic</div>
+                        <p>Tree-lined streets with restored bungalows and craftsman homes. Community feel with independent shops, cafes, and parks. Highly desirable.</p>
+                        <ul class="highlights">
+                            <li>Architectural character</li>
+                            <li>Walkable community</li>
+                            <li>Local business district</li>
+                            <li>Strong home values</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Virginia-Highland Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Druid%20Hills%2C%20Atlanta%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Druid Hills</h3>
+                        <div class="vibe">Established & Sophisticated</div>
+                        <p>Designed by landscape architects, this historic neighborhood features tree-canopied streets, impressive homes, and quiet elegance near Emory University.</p>
+                        <ul class="highlights">
+                            <li>Stunning tree coverage</li>
+                            <li>Architectural variety</li>
+                            <li>Near Emory University</li>
+                            <li>Strong community</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Druid Hills Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=East%20Atlanta%20Village%2C%20Atlanta%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>East Atlanta Village</h3>
+                        <div class="vibe">Trendy & Creative</div>
+                        <p>Bohemian vibe with converted lofts, street art, and indie restaurants. Attracts creative types seeking authentic urban living with growth potential.</p>
+                        <ul class="highlights">
+                            <li>Creative community</li>
+                            <li>Affordable entry point</li>
+                            <li>Growth trajectory</li>
+                            <li>Unique character</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse East Atlanta Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=West%20Atlanta%2C%20Atlanta%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>West Atlanta</h3>
+                        <div class="vibe">Emerging & Dynamic</div>
+                        <p>Revitalized neighborhoods with renewed investment, diverse dining, galleries, and emerging businesses. Excellent opportunity for value-conscious buyers.</p>
+                        <ul class="highlights">
+                            <li>Strong revitalization</li>
+                            <li>Growing appreciation</li>
+                            <li>Emerging businesses</li>
+                            <li>Community investment</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse West Atlanta Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Sandy%20Springs%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Sandy Springs</h3>
+                        <div class="vibe">Suburban Excellence</div>
+                        <p>Master-planned community with excellent schools, parks, shopping, and dining. Family-friendly with suburban comfort and urban convenience nearby.</p>
+                        <ul class="highlights">
+                            <li>Top-rated schools</li>
+                            <li>Excellent amenities</li>
+                            <li>Family-friendly</li>
+                            <li>Strong appreciation</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Sandy Springs Homes →</p>
+                    </div>
+                </a>
+
+               <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Inman%20Park%2C%20Atlanta%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Inman Park</h3>
+                        <div class="vibe">Historic & Eclectic</div>
+                        <p>Atlanta's most historic neighborhood. Victorian mansions, cultural events, diverse community, and walkable entertainment. Unique charm and character.</p>
+                        <ul class="highlights">
+                            <li>Historic architecture</li>
+                            <li>Cultural events</li>
+                            <li>Community focused</li>
+                            <li>Strong appreciation</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Inman Park Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=South%20Atlanta%2C%20Atlanta%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>South Atlanta</h3>
+                        <div class="vibe">Diverse & Affordable</div>
+                        <p>Diverse neighborhoods with strong community roots, affordable pricing, and emerging revitalization. Great for investors and families seeking value.</p>
+                        <ul class="highlights">
+                            <li>Affordable entry point</li>
+                            <li>Community investment</li>
+                            <li>Excellent value</li>
+                            <li>Growing potential</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse South Atlanta Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Fayetteville%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Fayetteville</h3>
+                        <div class="vibe">Suburban Charm</div>
+                        <p>Historic downtown with Southern charm, excellent schools, and thriving community. Known for strong sense of place and family-friendly atmosphere.</p>
+                        <ul class="highlights">
+                            <li>Historic downtown</li>
+                            <li>Top-rated schools</li>
+                            <li>Community events</li>
+                            <li>Strong property values</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Fayetteville Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Fairburn%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Fairburn</h3>
+                        <div class="vibe">Family-Friendly Growth</div>
+                        <p>Growing suburban community with good schools, parks, and reasonable pricing. Perfect for families seeking affordability with community amenities.</p>
+                        <ul class="highlights">
+                            <li>Great schools</li>
+                            <li>Affordable homes</li>
+                            <li>Parks & recreation</li>
+                            <li>Family-oriented</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Fairburn Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Hampton%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Hampton</h3>
+                        <div class="vibe">Small Town Living</div>
+                        <p>Charming small-town feel with lower costs of living and strong community spirit. Ideal for those seeking quiet suburban life with good value.</p>
+                        <ul class="highlights">
+                            <li>Small-town atmosphere</li>
+                            <li>Affordable pricing</li>
+                            <li>Strong community</li>
+                            <li>Quiet surroundings</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Hampton Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Peachtree%20City%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Peachtree City</h3>
+                        <div class="vibe">Master-Planned Luxury</div>
+                        <p>Award-winning master-planned community with golf courses, lakes, excellent schools, and extensive amenities. Premium suburban living at its finest.</p>
+                        <ul class="highlights">
+                            <li>Golf & country clubs</li>
+                            <li>Top-rated schools</li>
+                            <li>Planned amenities</li>
+                            <li>Strong investment value</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Peachtree City Homes →</p>
+                    </div>
+                </a>
+
+                <a target="_blank" href="https://janetbrailsfordhomes.kw.com/search?address=Hapeville%2C%20GA" style="text-decoration: none; color: inherit;">
+                    <div class="neighborhood-card">
+                        <h3>Hapeville</h3>
+                        <div class="vibe">Urban Convenience</div>
+                        <p>Convenient location with easy airport access, revitalization efforts, and growing dining/entertainment. Modern urban living with Southern hospitality.</p>
+                        <ul class="highlights">
+                            <li>Airport convenient</li>
+                            <li>Revitalization boom</li>
+                            <li>Growing dining scene</li>
+                            <li>Value appreciation</li>
+                        </ul>
+                        <p style="font-size: 14px; color: #c8102e; font-weight: 600; margin-top: 16px;">Browse Hapeville Homes →</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="section" style="background: linear-gradient(135deg, #1e0c10 0%, #1a0a0e 100%);">
+            <div class="section-header">
+                <span class="section-label">Choosing Your Community</span>
+                <h2>What to Consider</h2>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px;">
+                <div>
+                    <h3 style="font-size: 20px; color: #fff; margin-bottom: 16px; font-weight: 600;">Lifestyle Factors</h3>
+                    <ul style="list-style: none;">
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Commute to work/school
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Walkability & biking
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Dining & entertainment
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Parks & recreation
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Community atmosphere
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="font-size: 20px; color: #fff; margin-bottom: 16px; font-weight: 600;">Investment Factors</h3>
+                    <ul style="list-style: none;">
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            School district quality
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Appreciation history
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Future development plans
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Days on market trends
+                        </li>
+                        <li style="padding: 10px 0; padding-left: 24px; position: relative; color: #b07880; font-size: 16px;">
+                            <span style="position: absolute; left: 0; color: #c8102e;">•</span>
+                            Price appreciation rate
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="dark-section">
+        <span class="section-label" style="color: #c8102e;">Ready to Explore?</span>
+        <h2>Let's Find Your Neighborhood</h2>
+        <p>We know Atlanta's communities intimately. Let's discuss your lifestyle preferences, budget, and timeline to find the perfect neighborhood for you.</p>
+        <a href="#contact" class="dark-cta">Schedule a Neighborhood Tour</a>
+    </div>
+
+    <footer style="margin-top:40px;text-align:center;border-top:1px solid #3a1822;padding-top:20px;">
+<p>Janet Brailsford | Keller Williams Realty Atlanta Classic</p>
+
+<p>
+<a href="tel:+14049146695" style="color:#c8102e;text-decoration:none;">
+(404) 914-6695
+</a>
+&nbsp;|&nbsp;
+<a href="/cdn-cgi/l/email-protection#791318171c0d1b0b1810150a1f160b1d1116141c0a39120e571a1614" style="color:#c8102e;text-decoration:none;

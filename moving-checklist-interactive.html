@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Checklist | Janet Brailsford - Keller Williams Atlanta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #f0d5d8;
+            background: #0f0507;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 0 60px;
+            background: linear-gradient(135deg, #1a0208 0%, #2d0a12 50%, #0f0507 100%);
+            margin: -40px -40px 60px -40px;
+            padding: 80px 40px 60px;
+        }
+
+        .section-label {
+            color: #c8102e;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            color: #f0d5d8;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #b07880;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .print-btn {
+            display: inline-block;
+            padding: 12px 32px;
+            background: #c8102e;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            margin-bottom: 40px;
+        }
+
+        .print-btn:hover {
+            background: #a00824;
+            transform: translateY(-2px);
+        }
+
+        /* AGENT BRANDING HEADER */
+        .agent-header {
+            background: linear-gradient(135deg, #0a0304 0%, #150810 100%);
+            color: white;
+            padding: 20px 40px;
+            text-align: center;
+            border-bottom: 4px solid #c8102e;
+        }
+
+        .agent-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .agent-contact {
+            font-size: 14px;
+            color: #ddd;
+        }
+
+        .agent-contact a {
+            color: #c8102e;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 8px;
+        }
+
+        .agent-contact a:hover {
+            text-decoration: underline;
+        }
+
+        .checklist-section {
+            background: #1a0a0e;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 16px rgba(200,16,46,0.15);
+        }
+
+        .checklist-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            color: #f0d5d8;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #c8102e;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 15px 0;
+            border-bottom: 1px solid #3a1822;
+            transition: all 0.3s;
+        }
+
+        .checklist-item:last-child {
+            border-bottom: none;
+        }
+
+        .checklist-item:hover {
+            background: #301520;
+            padding-left: 10px;
+        }
+
+        .checklist-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            min-width: 20px;
+            margin-right: 15px;
+            margin-top: 3px;
+            cursor: pointer;
+            accent-color: #c8102e;
+        }
+
+        .checklist-item label {
+            cursor: pointer;
+            flex: 1;
+            font-size: 16px;
+        }
+
+        .checklist-item input[type="checkbox"]:checked + label {
+            color: #8a5560;
+            text-decoration: line-through;
+        }
+
+        .progress-bar {
+            background: #3a1822;
+            height: 8px;
+            border-radius: 4px;
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: #c8102e;
+            width: 0%;
+            transition: width 0.3s;
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 20px;
+        }
+
+        .timeline-marker {
+            width: 30px;
+            height: 30px;
+            background: #c8102e;
+            border-radius: 50%;
+            flex-shrink: 0;
+            margin-top: 5px;
+        }
+
+        .timeline-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: #f0d5d8;
+            margin-bottom: 10px;
+        }
+
+        .timeline-content p {
+            color: #b07880;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .cta-section {
+            background: #0a0304;
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            margin: 60px -40px -40px;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .cta-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 16px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 14px 40px;
+            background: #c8102e;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #a00824;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .checklist-section {
+                padding: 20px;
+            }
+
+            .checklist-section h2 {
+                font-size: 24px;
+            }
+
+            .cta-section {
+                margin: 40px -20px -20px;
+            }
+        }
+
+        @media print {
+            body {
+                background: #1a0a0e;
+            }
+
+            .print-btn,
+            .cta-section {
+                display: none;
+            }
+
+            .checklist-section {
+                page-break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- AGENT BRANDING HEADER -->
+    <div class="agent-header">
+        <h2>Janet Brailsford</h2>
+        <p style="margin-bottom: 8px; color: #8a5560;">Keller Williams Realty Atlanta Classic</p>
+        <div class="agent-contact">
+            <a href="tel:+14049146695">(404) 914-6695</a>
+            <span style="color: #b07880;">|</span>
+            <a href="/cdn-cgi/l/email-protection#abc1cac5cedfc9d9cac2c7d8cdc4d9cfc3c4c6ced8ebc0dc85c8c4c6"><span class="__cf_email__" data-cfemail="284249464d5c4a5a4941445b4e475a4c4047454d5b68435f064b4745">[email&#160;protected]</span></a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="section-label">Your Moving Timeline</div>
+        <h1>Complete Moving Checklist</h1>
+        <p>Stay organized every step of the way with this comprehensive moving checklist. Check off items as you complete them!</p>
+        <button class="print-btn" onclick="window.print()">🖨️ Print Checklist</button>
+        <button class="print-btn" onclick="downloadChecklist()" style="background: #0a0304; color: white; margin-left: 12px;">⬇️ Download Checklist</button>
+    </div>
+
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- 8-12 Weeks Before -->
+        <div class="checklist-section">
+            <h2>8-12 Weeks Before Moving</h2>
+            <div class="checklist-item">
+                <input type="checkbox" id="item1" onchange="updateProgress()">
+                <label for="item1">Start researching and comparing moving companies</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item2" onchange="updateProgress()">
+                <label for="item2">Review and update your home inventory</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item3" onchange="updateProgress()">
+                <label for="item3">Check your lease for move-out requirements</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item4" onchange="updateProgress()">
+                <label for="item4">Notify landlord or mortgage company of move date</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item5" onchange="updateProgress()">
+                <label for="item5">Start decluttering and sorting belongings</label>
+            </div>
+        </div>
+
+        <!-- 4-8 Weeks Before -->
+        <div class="checklist-section">
+            <h2>4-8 Weeks Before Moving</h2>
+            <div class="checklist-item">
+                <input type="checkbox" id="item6" onchange="updateProgress()">
+                <label for="item6">Book your moving company and confirm details</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item7" onchange="updateProgress()">
+                <label for="item7">Get quotes from at least 3 moving companies</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item8" onchange="updateProgress()">
+                <label for="item8">Measure doorways and spaces in new home</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item9" onchange="updateProgress()">
+                <label for="item9">Review and cancel unnecessary services</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item10" onchange="updateProgress()">
+                <label for="item10">Make copies of important documents</label>
+            </div>
+        </div>
+
+        <!-- 2-4 Weeks Before -->
+        <div class="checklist-section">
+            <h2>2-4 Weeks Before Moving</h2>
+            <div class="checklist-item">
+                <input type="checkbox" id="item11" onchange="updateProgress()">
+                <label for="item11">Notify utility companies of move date (electric, gas, water)</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item12" onchange="updateProgress()">
+                <label for="item12">Update address with bank, credit cards, and insurance</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item13" onchange="updateProgress()">
+                <label for="item13">Arrange mail forwarding with USPS</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item14" onchange="updateProgress()">
+                <label for="item14">Notify employer and update direct deposit info</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item15" onchange="updateProgress()">
+                <label for="item15">Start using items from pantry and freezer</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item16" onchange="updateProgress()">
+                <label for="item16">Schedule moving truck/reservation confirmation</label>
+            </div>
+        </div>
+
+        <!-- 1-2 Weeks Before -->
+        <div class="checklist-section">
+            <h2>1-2 Weeks Before Moving</h2>
+            <div class="checklist-item">
+                <input type="checkbox" id="item17" onchange="updateProgress()">
+                <label for="item17">Pack non-essential items</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item18" onchange="updateProgress()">
+                <label for="item18">Return rented items and equipment</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item19" onchange="updateProgress()">
+                <label for="item19">Update address with subscriptions and memberships</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item20" onchange="updateProgress()">
+                <label for="item20">Take meter readings and photos of current home</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item21" onchange="updateProgress()">
+                <label for="item21">Confirm details with moving company</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item22" onchange="updateProgress()">
+                <label for="item22">Plan for pets and children on moving day</label>
+            </div>
+        </div>
+
+        <!-- Moving Day -->
+        <div class="checklist-section">
+            <h2>Moving Day</h2>
+            <div class="checklist-item">
+                <input type="checkbox" id="item23" onchange="updateProgress()">
+                <label for="item23">Conduct final walkthrough of old home</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item24" onchange="updateProgress()">
+                <label for="item24">Check closets, cabinets, and storage areas</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item25" onchange="updateProgress()">
+                <label for="item25">Turn off lights, lock windows, and set alarm</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item26" onchange="updateProgress()">
+                <label for="item26">Take final meter readings</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item27" onchange="updateProgress()">
+                <label for="item27">Verify all boxes are loaded onto truck</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item28" onchange="updateProgress()">
+                <label for="item28">Lock up and leave keys for landlord/realtor</label>
+            </div>
+        </div>
+
+        <!-- After Move -->
+        <div class="checklist-section">
+            <h2>After Moving In</h2>
+            <div class="checklist-item">
+                <input type="checkbox" id="item29" onchange="updateProgress()">
+                <label for="item29">Inspect new home for damage and take photos</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item30" onchange="updateProgress()">
+                <label for="item30">Test utilities (electric, gas, water, internet)</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item31" onchange="updateProgress()">
+                <label for="item31">Update address with remaining services</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item32" onchange="updateProgress()">
+                <label for="item32">Update voter registration</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item33" onchange="updateProgress()">
+                <label for="item33">Unpack essential boxes first</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item34" onchange="updateProgress()">
+                <label for="item34">Get to know your new neighborhood</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item35" onchange="updateProgress()">
+                <label for="item35">Report moving completion to your insurance agent</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" id="item36" onchange="updateProgress()">
+                <label for="item36">Schedule home inspection (if required)</label>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready to Make Your Move?</h2>
+        <p>Let Janet help you every step of the way. Contact her today for guidance on your new home!</p>
+        <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="cta-button">Schedule a Consultation</a>
+    </div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        function updateProgress() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            const checked = document.querySelectorAll('input[type="checkbox"]:checked').length;
+            const percentage = (checked / checkboxes.length) * 100;
+            document.getElementById('progressFill').style.width = percentage + '%';
+        }
+
+        function downloadChecklist() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            let content = "MOVING CHECKLIST - Janet Brailsford\n";
+            content += "Keller Williams Realty Atlanta Classic\n\n";
+            content += "Phone: (404) 914-6695\n";
+            content += "Email: janetbrailsfordhomes@kw.com\n";
+            content += "Website: janetbrailsfordhomes.kw.com\n\n";
+            content += "═══════════════════════════════════════\n\n";
+            
+            document.querySelectorAll('.checklist-section').forEach(section => {
+                const title = section.querySelector('h2').textContent;
+                content += title + "\n";
+                content += "─────────────────────────────────────\n";
+                
+                section.querySelectorAll('.checklist-item').forEach(item => {
+                    const checkbox = item.querySelector('input[type="checkbox"]');
+                    const label = item.querySelector('label').textContent;
+                    const checked = checkbox.checked ? "✓" : "☐";
+                    content += checked + " " + label + "\n";
+                });
+                
+                content += "\n";
+            });
+            
+            const element = document.createElement('a');
+            element.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(content));
+            element.setAttribute('download', 'Moving-Checklist-Janet-Brailsford.txt');
+            element.style.display = 'none';
+            document.body.appendChild(element);
+            element.click();
+            document.body.removeChild(element);
+        }
+    </script>
+
+    <!-- AGENT FOOTER -->
+    <div style="background: #0a0304; color: white; padding: 40px; text-align: center; margin-top: 60px; border-top: 4px solid #c8102e;">
+        <div style="max-width: 1000px; margin: 0 auto;">
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 24px; margin-bottom: 12px;">Janet Brailsford</h3>
+            <p style="color: #ddd; margin-bottom: 16px; font-size: 16px;">Keller Williams Realty Atlanta Classic</p>
+            <p style="margin-bottom: 12px;">
+                <a href="tel:+14049146695" style="color: #c8102e; text-decoration: none; font-weight: 600;">(404) 914-6695</a>
+                <span style="color: #b07880;">  |  </span>
+                <a href="/cdn-cgi/l/email-protection#4228232c27362030232b2e31242d30262a2d2f27310229356c212d2f" style="color: #c8102e; text-decoration: none; font-weight: 600;"><span class="__cf_email__" data-cfemail="d0bab1beb5a4b2a2b1b9bca3b6bfa2b4b8bfbdb5a390bba7feb3bfbd">[email&#160;protected]</span></a>
+            </p>
+            <p style="font-size: 14px; color: #8a5560; margin-top: 2

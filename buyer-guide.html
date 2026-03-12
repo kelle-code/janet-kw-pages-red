@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyer Guide | Janet Brailsford - Keller Williams Atlanta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #f0d5d8;
+            background: #0f0507;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 120px 40px;
+            background: linear-gradient(135deg, #1a0208 0%, #2d0a12 50%, #0f0507 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: #c8102e;
+            border-radius: 50%;
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 68px;
+            font-weight: 700;
+            line-height: 1.1;
+            color: #fff;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero-subtitle {
+            font-size: 24px;
+            color: #c8102e;
+            font-weight: 500;
+            margin-bottom: 32px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            animation: fadeInUp 0.8s ease-out 0.1s both;
+        }
+
+        .hero-description {
+            font-size: 18px;
+            color: #d4a5ab;
+            max-width: 700px;
+            margin-bottom: 48px;
+            line-height: 1.8;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .hero-cta {
+            display: inline-block;
+            padding: 16px 36px;
+            background: #c8102e;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            animation: fadeInUp 0.8s ease-out 0.3s both;
+        }
+
+        .hero-cta:hover {
+            background: #a00824;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(200, 16, 46, 0.4);
+        }
+
+        /* Content Sections */
+        .section {
+            padding: 80px 40px;
+            background: #1a0a0e;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+
+        .section-header {
+            margin-bottom: 60px;
+            max-width: 800px;
+        }
+
+        .section-label {
+            font-size: 12px;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: #c8102e;
+            font-weight: 600;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: #fff;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .section-description {
+            font-size: 18px;
+            color: #c89098;
+            line-height: 1.8;
+        }
+
+        /* Grid Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+            margin-top: 40px;
+        }
+
+        .card {
+            padding: 40px;
+            border-radius: 8px;
+            background: #251018;
+            border: 1px solid #3a1822;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            background: #301520;
+            border-color: #c8102e;
+            transform: translateY(-4px);
+        }
+
+        .card-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #c8102e;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            color: #fff;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+
+        .card p {
+            font-size: 16px;
+            color: #b07880;
+            line-height: 1.7;
+        }
+
+        /* Two Column Section */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-top: 40px;
+        }
+
+        .two-column.reverse {
+            direction: rtl;
+        }
+
+        .two-column-content {
+            direction: ltr;
+        }
+
+        .two-column h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            color: #fff;
+            margin-bottom: 24px;
+            font-weight: 700;
+        }
+
+        .checklist {
+            list-style: none;
+            margin-top: 24px;
+        }
+
+        .checklist li {
+            padding: 12px 0;
+            padding-left: 32px;
+            position: relative;
+            font-size: 16px;
+            color: #c89098;
+            line-height: 1.6;
+        }
+
+        .checklist li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 6px;
+            height: 6px;
+            background: #c8102e;
+            border-radius: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* Dark Section */
+        .dark-section {
+            background: #0a0304;
+            color: #fff;
+            padding: 80px 40px;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+
+        .dark-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .dark-section p {
+            font-size: 18px;
+            color: #ddd;
+            line-height: 1.8;
+            max-width: 700px;
+            margin-bottom: 32px;
+        }
+
+        .dark-cta {
+            display: inline-block;
+            padding: 16px 36px;
+            background: #c8102e;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid #c8102e;
+        }
+
+        .dark-cta:hover {
+            background: transparent;
+            border-color: #c8102e;
+            transform: translateX(4px);
+        }
+
+        /* Footer */
+        footer {
+            background: #080203;
+            color: #fff;
+            padding: 60px 40px;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        footer p {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        footer a {
+            color: #c8102e;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #ff6b7a;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container, .hero, .section {
+                padding: 40px 24px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .section h2 {
+                font-size: 36px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr !important;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .two-column.reverse {
+                direction: ltr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Your Roadmap to Homeownership</div>
+            <h1>The Complete Buyer Guide</h1>
+            <p class="hero-description">Buying a home is one of life's biggest decisions. Whether this is your first purchase or you've owned before, we're here to guide you through every step with clarity and confidence.</p>
+            <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="hero-cta">Start Your Journey</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Getting Started -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Getting Started</span>
+                <h2>Everything You Need to Know</h2>
+                <p class="section-description">A successful home purchase begins with understanding the process. We'll walk you through each phase, from pre-approval to closing day.</p>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="card-number">01</div>
+                    <h3>Get Pre-Approved</h3>
+                    <p>Connect with a lender and determine your budget. Pre-approval shows sellers you're serious and gives you clarity on affordability.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">02</div>
+                    <h3>Find Your Home</h3>
+                    <p>Work with us to identify properties that match your needs, lifestyle, and investment goals across your ideal neighborhoods.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">03</div>
+                    <h3>Make an Offer</h3>
+                    <p>We'll help you craft a competitive offer that positions you to win while protecting your interests.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">04</div>
+                    <h3>Inspection & Appraisal</h3>
+                    <p>Professional evaluations ensure the property's condition and value align with your expectations and loan requirements.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">05</div>
+                    <h3>Final Walk-Through</h3>
+                    <p>Verify all agreed-upon repairs are complete and the home is ready for closing.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">06</div>
+                    <h3>Close on Your Home</h3>
+                    <p>Sign final documents, transfer funds, and receive the keys to your new home.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Home Inspection -->
+        <div class="section">
+            <div class="two-column">
+                <div class="two-column-content">
+                    <h3>The Home Inspection Process</h3>
+                    <p style="font-size: 16px; color: #b07880; line-height: 1.8; margin-bottom: 24px;">A professional inspection is your opportunity to learn everything about your potential home's condition. This protects your investment and prevents costly surprises after purchase.</p>
+                    <ul class="checklist">
+                        <li>Schedule within your contingency period</li>
+                        <li>Hire a licensed, certified inspector</li>
+                        <li>Attend the inspection if possible</li>
+                        <li>Request a detailed written report</li>
+                        <li>Review findings with your agent</li>
+                        <li>Decide on repair requests or renegotiation</li>
+                    </ul>
+                </div>
+                <div style="background: linear-gradient(135deg, rgba(200,16,46,0.25) 0%, rgba(15,5,7,0.6) 100%); padding: 60px 40px; border-radius: 8px; height: 100%; display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 64px; margin-bottom: 20px;">🏠</div>
+                        <p style="font-size: 14px; color: #b07880; line-height: 1.6;">Professional inspections typically cost $300-$500 and are one of the best investments in the buying process.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Financing -->
+        <div class="section" style="background: #0a0304; color: #fff;">
+            <div class="section-header" style="max-width: 100%;">
+                <span class="section-label" style="color: #c8102e;">Understanding Financing</span>
+                <h2 style="color: #fff;">Know Your Numbers</h2>
+                <p class="section-description" style="color: #ccc;">Your mortgage is likely the largest financial commitment you'll make. Understanding your options helps you choose the best loan for your situation.</p>
+            </div>
+
+            <div class="grid" style="margin-top: 40px;">
+                <div class="card" style="background: rgba(200,16,46,0.12); border-color: #3a1822; color: #fff;">
+                    <h3 style="color: #fff;">Fixed-Rate Mortgage</h3>
+                    <p style="color: #aaa;">Your interest rate remains the same for the entire loan term. Predictable payments make budgeting easier.</p>
+                </div>
+                <div class="card" style="background: rgba(200,16,46,0.12); border-color: #3a1822; color: #fff;">
+                    <h3 style="color: #fff;">Adjustable-Rate Mortgage</h3>
+                    <p style="color: #aaa;">Rates start lower but adjust after a set period. Good if you plan to sell or refinance within a few years.</p>
+                </div>
+                <div class="card" style="background: rgba(200,16,46,0.12); border-color: #3a1822; color: #fff;">
+                    <h3 style="color: #fff;">Down Payment</h3>
+                    <p style="color: #aaa;">Typically 10-20% of the purchase price. Larger down payments mean lower monthly payments and no PMI.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Final CTA -->
+    <div class="dark-section">
+        <span class="section-label" style="color: #c8102e;">Let's Get Started</span>
+        <h2>Ready to Find Your Home?</h2>
+        <p>We're here to answer your questions, address your concerns, and help you navigate the buying process with confidence. Let's connect and discuss your goals.</p>
+        <a target="_blank" href="https://janetbrailsfordhomes.kw.com/book-a-real-estate-consultation" class="dark-cta">Schedule a Consultation</a>
+    </div>
+
+    <footer style="margin-top:40px;text-align:center;border-top:1px solid #3a1822;padding-top:20px;">
+<p>Janet Brailsford | Keller Williams Realty Atlanta Classic</p>
+
+<p>
+<a href="tel:+14049146695" style="color:#c8102e;text-decoration:none;">
+(404) 914-6695
+</a>
+&nbsp;|&nbsp;
+<a href="/cdn-cgi/l/email-protection#d8b2b9b6bdacbaaab9b1b4abbeb7aabcb0b7b5bdab98b3aff6bbb7b5" style="color:#c8102e;text-decoration:none;
